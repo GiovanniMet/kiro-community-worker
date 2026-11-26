@@ -5,7 +5,7 @@ const CONFIG = {
   statePath:
     "/state/latest.json",
 
-  metadataCacheTtl: 3600,
+  metadataCacheTtl: 300,
 
   stateCacheTtl: 300,
 
